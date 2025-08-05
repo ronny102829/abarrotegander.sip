@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abarrotes El Buen Sabor</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Barra de navegación -->
+  <header>
+    <div class="logo">El Buen Sabor</div>
+    <nav id="nav">
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+  </header>
+
+  <!-- Sección Inicio -->
+  <section id="inicio" class="inicio">
+    <div class="inicio-texto">
+      <h1>Bienvenido a El Buen Sabor</h1>
+      <p>Ofrecemos productos frescos, de calidad y a precios justos para tu hogar.</p>
+      <a href="#servicios" class="btn">Ver servicios</a>
+    </div>
+    <div class="inicio-imagen">
+      <img src="./asset/logho.png" alt="Imagen de tienda">
+    </div>
+  </section>
+
+  <!-- Sección Servicios -->
+  <section id="servicios" class="servicios">
+    <h2>Nuestros Servicios</h2>
+    <div class="servicios-grid">
+      <div class="card">
+        <img src="./asset/productos frescos.jpg" alt="Productos frescos">
+        <h3>Venta de Productos Frescos</h3>
+        <p>Frutas, verduras y abarrotes frescos todos los días.</p>
+      </div>
+      <div class="card">
+        <img src="./asset/deliveri.jpg" alt="Entrega a domicilio">
+        <h3>Entrega a Domicilio</h3>
+        <p>Recibe tu pedido sin salir de casa, rápido y seguro.</p>
+      </div>
+      <div class="card">
+        <img src="./asset/promociones.jpg" alt="Promociones semanales">
+        <h3>Promociones Semanales</h3>
+        <p>Ofertas especiales para nuestros clientes frecuentes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Contacto -->
+  <section id="contacto" class="contacto">
+    <h2>Contáctanos</h2>
+    <form>
+      <input type="text" placeholder="Nombre" required>
+      <input type="email" placeholder="Correo electrónico" required>
+      <textarea placeholder="Mensaje" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 El Buen Sabor. Todos los derechos reservados.</p>
+    <div class="redes">
+      <a href="#">Facebook</a>
+      <a href="#">Instagram</a>
+      <a href="#">WhatsApp</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

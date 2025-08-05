@@ -1,0 +1,215 @@
+:root {
+  --color-principal: #27ae60;
+  --color-secundario: #fff;
+  --color-texto: #333;
+  --color-fondo: #f2f2f2;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--color-fondo);
+  color: var(--color-texto);
+}
+
+/* Header */
+header {
+  background: var(--color-principal);
+  color: var(--color-secundario);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+}
+
+nav a {
+  color: var(--color-secundario);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #e0e0e0;
+}
+
+.menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: white;
+  cursor: pointer;
+}
+
+/* Inicio */
+.inicio {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 2rem;
+  background: linear-gradient(135deg, #27ae60, #2ecc71);
+  color: white;
+}
+
+.inicio-texto {
+  flex: 1;
+  min-width: 300px;
+}
+
+.inicio-texto h1 {
+  font-size: 2rem;
+}
+
+.inicio-texto p {
+  margin: 1rem 0;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  background: white;
+  color: var(--color-principal);
+  border-radius: 5px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #f0f0f0;
+}
+
+.inicio-imagen {
+  flex: 1;
+  min-width: 300px;
+}
+
+.inicio-imagen img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Servicios */
+.servicios {
+  padding: 2rem;
+  text-align: center;
+}
+
+.servicios-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 1rem;
+  width: 250px;
+  box-shadow: 0 0 10px #ccc;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+/* Contacto */
+.contacto {
+  padding: 2rem;
+  text-align: center;
+  background: white;
+}
+
+.contacto form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 400px;
+  margin: auto;
+}
+
+.contacto input, .contacto textarea {
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.contacto button {
+  padding: 0.6rem;
+  background: var(--color-principal);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.contacto button:hover {
+  background: #219150;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+.redes a {
+  color: white;
+  margin: 0 0.5rem;
+  text-decoration: none;
+}
+
+.redes a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav ul {
+    display: none;
+    flex-direction: column;
+    background: var(--color-principal);
+    padding: 1rem;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 150px;
+  }
+  nav ul.active {
+    display: flex;
+  }
+  .menu-btn {
+    display: block;
+  }
+  .inicio {
+    flex-direction: column;
+    text-align: center;
+  }
+}
